@@ -33,29 +33,33 @@ class GroceryList:
         self.budget = 75
         self.listScore = self.calculateScore()
 
+    # Select a subset without repeating food items.
+    def subset(self, n):
+        selected = random.sample(
+            list(self.items.items()), min(n, len(self.items))
+        )
+        return GroceryList(dict(selected))
+    
+
     def calculateScore(self):
         totalNutrition = 0
         totalCost = 0
-        # we shouldn't add each item's score because each item score is 
-        # already divided by its price --> So can recover each item's nutrition
-        # score by multiplying item.score by item.price.
+
+        # Recover the nutrition score before dividing by cost.
         for item, quantity in self.items.items():
             totalNutrition += item.score * item.price * quantity
             totalCost += item.price * quantity
 
-        # Penalize invalid grocery lists that goes over the budget (75)
+        # Penalize empty lists or lists over the budget.
         if totalCost > self.budget or totalCost == 0:
             return -float("inf")
 
-        return totalNutrition / totalCost
-    
-    #return a subset of size n of original grocery list
-    def subset(self, n):
-        subset = {}
-        for i in range(n):
-            item = random.choice(list(self.items.items()))
-            subset[item[0]] = item[1]
-        return GroceryList(subset)
+        # Reward diversity in food categories.
+        categories = {item.category for item, qty in self.items.items() if qty > 0}
+        diversity_reward = len(categories) * 10
+
+        return (totalNutrition / totalCost) + diversity_reward
+
 
 
 
