@@ -1,8 +1,4 @@
-import pandas as pd
-
-
-
-
+import random
 
 class FoodItem:
 
@@ -21,7 +17,6 @@ class FoodItem:
         self.score = self.itemScore()
 
         
-
     def itemScore(self):
         # +1 is to avoid divide by 0 errors
         # For ultraprocessed food the protein and fiber reward is reduced by half
@@ -31,8 +26,6 @@ class FoodItem:
 
         return nutrition / self.price
 
-
-    
 # Chromosome
 class GroceryList:
     def __init__(self, items: dict[FoodItem, int]):
@@ -56,58 +49,14 @@ class GroceryList:
 
         return totalNutrition / totalCost
     
-
-import pandas as pd
-
-def loadFoodItems(filename):
-    df = pd.read_csv(filename)
-
-    columns = [
-        "name", "store", "harmonized single category",
-        "f_FPro_class", "price", "package_weight",
-        "Protein", "Fiber, total dietary", "Sugars, total"
-    ]
-
-    #I decided to remove products with missing required nutritional information 
-    # rather than assume their missing values are zero.
-
-    # Remove rows with missing required values
-    df = df.dropna(subset=columns)
-
-    # Remove invalid prices and weights
-    df = df[(df["price"] > 0) & (df["package_weight"] > 0)]
-    df = df[df["f_FPro_class"].isin([0, 1, 2, 3])]
-
-    foodItems = []
-
-    for _, row in df.iterrows():
-        item = FoodItem(
-            row["name"],
-            row["store"],
-            row["harmonized single category"],
-            int(row["f_FPro_class"]),
-            row["price"],
-            row["package_weight"],
-            row["Protein"],
-            row["Fiber, total dietary"],
-            row["Sugars, total"]
-        )
-
-        foodItems.append(item)
-
-    return foodItems
-
-
-if __name__ == "__main__":
-    foods = loadFoodItems("data/GroceryDB_foods.csv")
-
-    print("Number of valid food items:", len(foods))
-
-    for item in foods[:5]:
-        print(item.name, item.price, item.score)
+    #return a subset of size n of original grocery list
+    def subset(self, n):
+        subset = {}
+        for i in range(n):
+            item = random.choice(list(self.items.items()))
+            subset[item[0]] = item[1]
+        return GroceryList(subset)
 
 
 
-
-
-
+    
