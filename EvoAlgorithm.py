@@ -73,7 +73,7 @@ def rank(P, num_parents):
     p = [n - i for i in range(n)] 
     return random.choices(sorted_P, weights = p, k = num_parents) 
 
-def roulette(P):
+def roulette(P, num_parents):
     # Select parents based on their fitness, giving individuals
     # with higher fitness a higher chance of being selected.
     valid_P = [
