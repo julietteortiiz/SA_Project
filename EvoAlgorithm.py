@@ -87,16 +87,19 @@ def loadFoodItems(filename):
 
     return foodItems
 
-def initialize_solution(selected_foods):
+def initialize_solution(selected_foods, budget=75):
     g_list = {}
     total_cost = 0
 
-    for item in selected_foods:
-        quantity = random.randint(1, 5)
+    for item in random.sample(selected_foods, len(selected_foods)):
+        max_affordable = int((budget - total_cost) // item.price)
+        if max_affordable < 1:
+            continue  
 
-        if total_cost + (item.price * quantity) <= 75: # keep in the budget
-            g_list[item] = quantity
-            total_cost += item.price * quantity 
+        quantity = random.randint(1, min(5, max_affordable))
+        g_list[item] = quantity
+        total_cost += item.price * quantity
+
     return GroceryList(g_list)
 
 
