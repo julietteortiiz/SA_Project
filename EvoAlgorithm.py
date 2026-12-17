@@ -3,6 +3,29 @@ import pandas as pd
 import random
 import math
 import argparse
+import re
+
+
+# This is a filter This removes products whose recorded weight is more than
+# twice the weight extracted from their name.
+def valid_package_weight(row):
+    name = row["name"].lower()
+    weight = row["package_weight"]
+
+    match = re.search(r"(\d+(?:\.\d+)?)\s*(oz|lb)\b", name)
+
+    if match is None:
+        return True
+
+    amount = float(match.group(1))
+    unit = match.group(2)
+
+    if unit == "oz":
+        expected_weight = amount * 28.3495
+    else:
+        expected_weight = amount * 453.592
+
+    return weight <= expected_weight * 2
 
 
 
@@ -13,7 +36,7 @@ def loadFoodItems(filename):
     columns = [
         "name", "store", "harmonized single category",
         "f_FPro_class", "price", "package_weight",
-        "Protein", "Fiber, total dietary", "Sugars, total"
+        "Protein", "Fiber, total dietary"
     ]
 
     #I decided to remove products with missing required nutritional information 
@@ -24,6 +47,27 @@ def loadFoodItems(filename):
     # Remove invalid prices and weights
     df = df[(df["price"] > 0) & (df["package_weight"] > 0)]
     df = df[df["f_FPro_class"].isin([0, 1, 2, 3])]
+
+
+
+     # Keep nutritional values marked as converted to 100g
+    df = df[df["is_Nuts_Converted_100g"] == 1]
+
+    # Remove invalid nutritional values
+    df = df[
+        (df["Protein"] >= 0) &
+        (df["Fiber, total dietary"] >= 0) &
+        (df["Protein"] + df["Fiber, total dietary"] <= 100)
+    ]
+
+    # Remove packages over 10kg
+    df = df[df["package_weight"] <= 10000]
+    df = df[df.apply(valid_package_weight, axis=1)]
+
+    
+
+
+
 
     foodItems = []
 
@@ -37,7 +81,6 @@ def loadFoodItems(filename):
             row["package_weight"],
             row["Protein"],
             row["Fiber, total dietary"],
-            row["Sugars, total"]
         )
 
         foodItems.append(item)
@@ -153,6 +196,7 @@ def apply_mutation(offspring, all_food_items, mutation_probability):
 
 
 # Repair grocery lists that exceed the budget or are empty.
+
 def repair(offspring, all_food_items):
     repaired_offspring = []
 
@@ -160,7 +204,7 @@ def repair(offspring, all_food_items):
         items = child.items.copy()
         total_cost = sum(item.price * qty for item, qty in items.items())
 
-        # Reduce quantities until the list is within budget.
+        # Remove quantities until within budget
         while total_cost > 75 and items:
             item = random.choice(list(items))
             items[item] -= 1
@@ -169,15 +213,47 @@ def repair(offspring, all_food_items):
             if items[item] == 0:
                 del items[item]
 
-        # Make sure the grocery list is not empty.
-        if not items:
-            affordable = [item for item in all_food_items if item.price <= 75]
-            item = random.choice(affordable)
-            items[item] = 1
+        # Ensure at least five distinct food items
+        while len(items) < 5:
+            affordable = []
+
+            # Try random products first
+            for _ in range(50):
+                candidate = random.choice(all_food_items)
+
+                if candidate not in items and candidate.price <= 75 - total_cost:
+                    affordable.append(candidate)
+                    break
+
+            # Search the entire dataset if necessary
+            if not affordable:
+                affordable = [
+                    item for item in all_food_items
+                    if item not in items
+                    and item.price <= 75 - total_cost
+                ]
+
+            if affordable:
+                item = random.choice(affordable)
+                items[item] = 1
+                total_cost += item.price
+
+            elif items:
+                # Free up money to add more items
+                item = random.choice(list(items))
+                items[item] -= 1
+                total_cost -= item.price
+
+                if items[item] == 0:
+                    del items[item]
+
+            else:
+                raise ValueError("Cannot create an affordable list")
 
         repaired_offspring.append(GroceryList(items))
 
     return repaired_offspring
+
 
 
 
@@ -240,9 +316,36 @@ def genetic_algorithm(all_food_items, population_size, method,
     return best, history
 
 
+
+def random_search(all_food_items, evaluations, seed):
+    random.seed(seed)
+
+    best = None
+    history = []
+
+    for i in range(evaluations):
+
+        # Generate a random individual using the same
+        # method as the GA's initial population.
+        individual = initialize_population(all_food_items, 1)
+        individual = repair(individual, all_food_items)[0]
+
+        # Keep the best solution found so far.
+        if best is None or individual.listScore > best.listScore:
+            best = individual
+
+        history.append({
+            "evaluation": i + 1,
+            "best": best.listScore
+        })
+
+    return best, history
+
+
+
+
     
 if __name__ == "__main__":
-   if __name__ == "__main__":
 
     # Allows changing the GA parameters using the command line.
     parser = argparse.ArgumentParser()
@@ -259,6 +362,13 @@ if __name__ == "__main__":
     all_food_items = loadFoodItems("data/GroceryDB_foods.csv")
     print("Total Food Items:", len(all_food_items))
 
+    
+
+
+
+
+    GroceryList.evaluation_count = 0
+
     best, history = genetic_algorithm(
         all_food_items,
         args.population,
@@ -269,6 +379,8 @@ if __name__ == "__main__":
         args.seed
     )
 
+    print("Actual GA Evaluations:", GroceryList.evaluation_count)
+
     print("\nBest Grocery List:")
 
     for item, qty in best.items.items():
@@ -278,7 +390,37 @@ if __name__ == "__main__":
 
     print("Total Cost:", total_cost)
     print("Final Fitness:", best.listScore)
-         
 
+    #Testing Random Search
 
+    evaluations = args.population + args.generations * (
+        args.population - 1
+    )
+
+    GroceryList.evaluation_count = 0  # IMPORTANT
+
+    random_best, random_history = random_search(
+        all_food_items,
+        evaluations=evaluations,
+        seed=args.seed
+    )
+
+    print("Actual Random Search Evaluations:",
+          GroceryList.evaluation_count)
+
+    print("Fitness Evaluation Budget:", evaluations)
+
+    print("\nRandom Search Results:")
+
+    for item, qty in random_best.items.items():
+        print(item.name, qty)
+
+    
+    # Calculate the total cost of the random search solution
+    random_cost = sum(
+        item.price * qty for item, qty in random_best.items.items()
+    )
+    print("Total Cost:", round(random_cost, 2))
+
+    print("Final Fitness:", random_best.listScore)
 
