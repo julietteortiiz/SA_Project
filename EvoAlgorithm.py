@@ -285,6 +285,23 @@ def genetic_algorithm(all_food_items, population_size, method,
         best = max(P, key=lambda x: x.listScore)
         mean = sum(x.listScore for x in P) / len(P)
 
+        # Show how the best grocery list evolves.
+        if generation in [0, 100, 250, 500, 1000]:
+            print(f"\nBest Grocery List at Generation {generation}:")
+
+            for item, qty in best.items.items():
+                print(item.name, qty)
+
+            total_cost = sum(
+                item.price * qty for item, qty in best.items.items()
+            )
+
+            print("Total Cost:", round(total_cost, 2))
+            print("Fitness:", round(best.listScore, 4))
+            print()
+
+
+
         # Record fitness for our experiments.
         history.append({
             "generation": generation,

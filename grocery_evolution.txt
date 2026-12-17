@@ -1,0 +1,1145 @@
+Total Food Items: 20477
+
+Best Grocery List at Generation 0:
+Organic Carrots, 2 lb 5
+Organic Pacific Nori, 0.9 oz 1
+Great Value Natural Brown Long Grain Rice, 32 oz 5
+Hershey&#39;s Milk Chocolate Bar - 1.55oz 5
+Red Lentils, 27 oz 3
+Total Cost: 47.36
+Fitness: 95.9316
+
+Generation 0: Best = 95.9316, Mean = 54.0082
+Generation 1: Best = 114.6773, Mean = 62.0923
+Generation 2: Best = 114.6773, Mean = 69.6701
+Generation 3: Best = 117.2069, Mean = 80.1892
+Generation 4: Best = 125.6783, Mean = 89.9988
+Generation 5: Best = 133.3455, Mean = 98.8129
+Generation 6: Best = 133.3455, Mean = 107.6650
+Generation 7: Best = 134.7135, Mean = 114.6845
+Generation 8: Best = 137.7581, Mean = 118.4242
+Generation 9: Best = 142.8142, Mean = 123.2105
+Generation 10: Best = 151.3878, Mean = 125.5515
+Generation 11: Best = 151.3878, Mean = 132.0047
+Generation 12: Best = 160.6936, Mean = 134.7736
+Generation 13: Best = 160.6936, Mean = 138.0478
+Generation 14: Best = 160.6936, Mean = 142.2261
+Generation 15: Best = 160.6936, Mean = 144.9563
+Generation 16: Best = 166.6167, Mean = 147.2413
+Generation 17: Best = 174.9096, Mean = 146.7519
+Generation 18: Best = 174.9096, Mean = 149.1056
+Generation 19: Best = 174.9096, Mean = 147.3952
+Generation 20: Best = 185.6774, Mean = 151.8092
+Generation 21: Best = 185.6774, Mean = 154.3229
+Generation 22: Best = 185.6774, Mean = 155.9975
+Generation 23: Best = 185.6774, Mean = 160.0103
+Generation 24: Best = 185.6774, Mean = 161.8326
+Generation 25: Best = 190.6228, Mean = 164.0230
+Generation 26: Best = 190.6228, Mean = 163.4683
+Generation 27: Best = 190.6228, Mean = 168.0702
+Generation 28: Best = 190.6228, Mean = 168.1598
+Generation 29: Best = 198.9388, Mean = 170.7052
+Generation 30: Best = 198.9388, Mean = 173.8549
+Generation 31: Best = 198.9388, Mean = 177.5156
+Generation 32: Best = 198.9388, Mean = 179.7348
+Generation 33: Best = 201.7068, Mean = 180.0363
+Generation 34: Best = 201.7068, Mean = 179.4673
+Generation 35: Best = 209.0393, Mean = 180.2711
+Generation 36: Best = 209.0393, Mean = 177.9444
+Generation 37: Best = 209.0393, Mean = 176.9851
+Generation 38: Best = 209.0393, Mean = 180.7258
+Generation 39: Best = 209.0393, Mean = 185.2892
+Generation 40: Best = 209.0393, Mean = 187.1367
+Generation 41: Best = 209.0393, Mean = 183.3326
+Generation 42: Best = 209.0393, Mean = 184.8676
+Generation 43: Best = 210.4768, Mean = 186.9178
+Generation 44: Best = 210.4768, Mean = 188.4808
+Generation 45: Best = 210.4768, Mean = 188.0559
+Generation 46: Best = 213.3193, Mean = 189.1053
+Generation 47: Best = 213.3193, Mean = 189.3913
+Generation 48: Best = 213.7054, Mean = 190.1208
+Generation 49: Best = 213.7054, Mean = 192.4067
+Generation 50: Best = 213.7054, Mean = 193.2909
+Generation 51: Best = 224.6718, Mean = 195.3855
+Generation 52: Best = 224.6718, Mean = 198.1614
+Generation 53: Best = 224.6718, Mean = 197.9745
+Generation 54: Best = 224.6718, Mean = 199.2067
+Generation 55: Best = 224.6718, Mean = 197.4475
+Generation 56: Best = 233.3562, Mean = 199.5684
+Generation 57: Best = 233.3562, Mean = 202.2850
+Generation 58: Best = 233.3562, Mean = 206.3621
+Generation 59: Best = 233.3562, Mean = 211.1248
+Generation 60: Best = 233.3562, Mean = 211.3046
+Generation 61: Best = 233.3562, Mean = 211.6276
+Generation 62: Best = 233.3562, Mean = 211.2842
+Generation 63: Best = 233.3562, Mean = 212.8790
+Generation 64: Best = 233.3562, Mean = 212.6076
+Generation 65: Best = 233.3562, Mean = 216.2200
+Generation 66: Best = 235.1764, Mean = 216.1875
+Generation 67: Best = 236.7866, Mean = 218.0246
+Generation 68: Best = 236.7866, Mean = 212.3968
+Generation 69: Best = 236.7866, Mean = 214.4254
+Generation 70: Best = 236.7866, Mean = 217.6926
+Generation 71: Best = 236.7866, Mean = 219.3396
+Generation 72: Best = 236.7866, Mean = 215.5120
+Generation 73: Best = 236.7866, Mean = 218.3939
+Generation 74: Best = 236.7866, Mean = 220.3614
+Generation 75: Best = 237.9269, Mean = 222.0189
+Generation 76: Best = 238.3158, Mean = 222.6106
+Generation 77: Best = 241.8431, Mean = 219.1802
+Generation 78: Best = 241.8431, Mean = 219.9393
+Generation 79: Best = 246.2005, Mean = 219.1040
+Generation 80: Best = 246.9323, Mean = 223.3396
+Generation 81: Best = 246.9323, Mean = 223.2277
+Generation 82: Best = 246.9323, Mean = 222.4189
+Generation 83: Best = 246.9323, Mean = 226.9397
+Generation 84: Best = 248.3296, Mean = 225.2060
+Generation 85: Best = 248.3296, Mean = 225.2640
+Generation 86: Best = 248.3296, Mean = 222.2184
+Generation 87: Best = 248.3296, Mean = 221.3935
+Generation 88: Best = 248.3296, Mean = 229.1174
+Generation 89: Best = 256.5398, Mean = 228.5244
+Generation 90: Best = 256.5398, Mean = 228.9534
+Generation 91: Best = 256.5398, Mean = 228.2176
+Generation 92: Best = 256.5398, Mean = 229.4483
+Generation 93: Best = 272.9431, Mean = 233.6709
+Generation 94: Best = 272.9431, Mean = 231.5021
+Generation 95: Best = 272.9431, Mean = 232.2247
+Generation 96: Best = 275.6449, Mean = 232.6374
+Generation 97: Best = 275.6449, Mean = 234.7263
+Generation 98: Best = 275.6449, Mean = 238.3666
+Generation 99: Best = 282.0936, Mean = 236.3242
+
+Best Grocery List at Generation 100:
+Veg-All Original Mixed Vegetables, Canned Vegetables, 15 oz 1
+Red Lentils, 27 oz 2
+Johnsonville Cobblestone Mill Sausage Rolls - 15oz.6ct 1
+Hamburger Helper, Chili Macaroni, 5.2 oz box 1
+Moong Spilt Chilka, 2 lb 1
+Ritz Crisp & Thins Salt & Vinegar Chips - 7.1oz 1
+Hungry Jack Mashed Potatoes, 15.3 oz 1
+Black Cherry Conserves, 10 oz 1
+Quaker Quick 5-Minute Grits, 24 oz Canister 1
+Jell-O Creme Brulee Sugar Free Ready-to-Eat Rice Pudding Snacks, 4 ct Cups 1
+Carrots, Tomatoes & Broccoli Snack Tray with Hidden Valley Ranch Dressing , 7 oz 1
+Organic Wild Blueberry Fruit Spread, 17 oz 1
+Badia Organic Ground Flax Seed, 16 Oz 1
+Brownberry Oatnut Bread - 24oz 1
+Fresh Gourmet Classic Caesar Premium Croutons 5oz 1
+Queso With Jalapeno, 16 oz 1
+Gardein Plant-Based, Vegan Nashville Hot Chick'n Tenders, 8.1 Oz 1
+FAGE Total 0% Milk Fat Greek Strained Yogurt, 17.6 Oz 1
+Chicken Sriracha Strip, 0.8 oz 1
+Old El Paso Taco Seasoning Mix, Original, 1 oz 1
+Great Value Pinto Beans, 8 lb 1
+Great Value Premium Tomato Basil Chunk Light Tuna, 2.6 oz 1
+Total Cost: 74.77
+Fitness: 282.0936
+
+Generation 100: Best = 282.0936, Mean = 240.7640
+Generation 101: Best = 282.0936, Mean = 238.9901
+Generation 102: Best = 282.0936, Mean = 243.6185
+Generation 103: Best = 283.3510, Mean = 249.4995
+Generation 104: Best = 283.3510, Mean = 250.5561
+Generation 105: Best = 283.3510, Mean = 248.4408
+Generation 106: Best = 283.3510, Mean = 250.6850
+Generation 107: Best = 283.3510, Mean = 253.9863
+Generation 108: Best = 283.3510, Mean = 252.0844
+Generation 109: Best = 288.8951, Mean = 253.3072
+Generation 110: Best = 288.8951, Mean = 260.7941
+Generation 111: Best = 288.8951, Mean = 263.2799
+Generation 112: Best = 292.5072, Mean = 266.4835
+Generation 113: Best = 292.5072, Mean = 269.4853
+Generation 114: Best = 292.5072, Mean = 267.1301
+Generation 115: Best = 320.6079, Mean = 269.4901
+Generation 116: Best = 320.6079, Mean = 273.5547
+Generation 117: Best = 324.8870, Mean = 273.6589
+Generation 118: Best = 324.8870, Mean = 272.7709
+Generation 119: Best = 324.8870, Mean = 277.5660
+Generation 120: Best = 333.9877, Mean = 282.6293
+Generation 121: Best = 352.7343, Mean = 293.6049
+Generation 122: Best = 359.9919, Mean = 294.9590
+Generation 123: Best = 359.9919, Mean = 304.4239
+Generation 124: Best = 359.9919, Mean = 308.3440
+Generation 125: Best = 382.3091, Mean = 318.9330
+Generation 126: Best = 394.9612, Mean = 328.3261
+Generation 127: Best = 394.9612, Mean = 335.5254
+Generation 128: Best = 400.5287, Mean = 347.6013
+Generation 129: Best = 400.5287, Mean = 356.3000
+Generation 130: Best = 420.1896, Mean = 362.4161
+Generation 131: Best = 420.1896, Mean = 362.3737
+Generation 132: Best = 422.9211, Mean = 373.5722
+Generation 133: Best = 422.9211, Mean = 387.7639
+Generation 134: Best = 433.8372, Mean = 379.1594
+Generation 135: Best = 433.8372, Mean = 387.8262
+Generation 136: Best = 433.8372, Mean = 398.5193
+Generation 137: Best = 443.8943, Mean = 392.4631
+Generation 138: Best = 448.1360, Mean = 406.7962
+Generation 139: Best = 460.2896, Mean = 398.9664
+Generation 140: Best = 460.2896, Mean = 407.5980
+Generation 141: Best = 460.2896, Mean = 408.9343
+Generation 142: Best = 465.6176, Mean = 417.3056
+Generation 143: Best = 465.6176, Mean = 426.6318
+Generation 144: Best = 465.6176, Mean = 428.6883
+Generation 145: Best = 465.6176, Mean = 424.0476
+Generation 146: Best = 465.6176, Mean = 432.3233
+Generation 147: Best = 465.6176, Mean = 428.5427
+Generation 148: Best = 470.5477, Mean = 430.1099
+Generation 149: Best = 470.5477, Mean = 431.1088
+Generation 150: Best = 470.5477, Mean = 428.8525
+Generation 151: Best = 470.5477, Mean = 439.0773
+Generation 152: Best = 472.9431, Mean = 431.5439
+Generation 153: Best = 474.6124, Mean = 443.4050
+Generation 154: Best = 474.6124, Mean = 443.9549
+Generation 155: Best = 477.7136, Mean = 425.9128
+Generation 156: Best = 477.7136, Mean = 435.2368
+Generation 157: Best = 477.7136, Mean = 448.0381
+Generation 158: Best = 477.7136, Mean = 445.6642
+Generation 159: Best = 477.7136, Mean = 455.3673
+Generation 160: Best = 477.7136, Mean = 452.1125
+Generation 161: Best = 480.1574, Mean = 436.8557
+Generation 162: Best = 480.1574, Mean = 455.1101
+Generation 163: Best = 481.6014, Mean = 449.8222
+Generation 164: Best = 483.4521, Mean = 458.6317
+Generation 165: Best = 483.4521, Mean = 453.1616
+Generation 166: Best = 484.0666, Mean = 443.5931
+Generation 167: Best = 484.0666, Mean = 458.3374
+Generation 168: Best = 484.0666, Mean = 456.3611
+Generation 169: Best = 484.0666, Mean = 448.4336
+Generation 170: Best = 486.4237, Mean = 453.7952
+Generation 171: Best = 486.4237, Mean = 452.1761
+Generation 172: Best = 486.4237, Mean = 456.9870
+Generation 173: Best = 486.4237, Mean = 460.9111
+Generation 174: Best = 486.4237, Mean = 456.3795
+Generation 175: Best = 486.4237, Mean = 447.0007
+Generation 176: Best = 488.0719, Mean = 467.1224
+Generation 177: Best = 488.0719, Mean = 466.4608
+Generation 178: Best = 488.0719, Mean = 460.8653
+Generation 179: Best = 488.0719, Mean = 465.0187
+Generation 180: Best = 489.3867, Mean = 463.6452
+Generation 181: Best = 489.3867, Mean = 457.8195
+Generation 182: Best = 489.3867, Mean = 482.5925
+Generation 183: Best = 490.0897, Mean = 465.6219
+Generation 184: Best = 490.0897, Mean = 461.5574
+Generation 185: Best = 490.9991, Mean = 474.5016
+Generation 186: Best = 490.9991, Mean = 464.0732
+Generation 187: Best = 490.9991, Mean = 466.0435
+Generation 188: Best = 494.4996, Mean = 465.7398
+Generation 189: Best = 494.4996, Mean = 466.0711
+Generation 190: Best = 494.4996, Mean = 476.7035
+Generation 191: Best = 494.4996, Mean = 461.0701
+Generation 192: Best = 495.3447, Mean = 462.1839
+Generation 193: Best = 495.3447, Mean = 471.1612
+Generation 194: Best = 495.3447, Mean = 467.8848
+Generation 195: Best = 495.3447, Mean = 469.0744
+Generation 196: Best = 495.3447, Mean = 477.2633
+Generation 197: Best = 495.3447, Mean = 470.8053
+Generation 198: Best = 495.3447, Mean = 468.8926
+Generation 199: Best = 495.3447, Mean = 470.1762
+Generation 200: Best = 495.3447, Mean = 486.3654
+Generation 201: Best = 495.3447, Mean = 479.4514
+Generation 202: Best = 495.3447, Mean = 475.4510
+Generation 203: Best = 495.6422, Mean = 463.0015
+Generation 204: Best = 499.0357, Mean = 471.7525
+Generation 205: Best = 499.0357, Mean = 471.3528
+Generation 206: Best = 499.0357, Mean = 475.5270
+Generation 207: Best = 499.0357, Mean = 471.4865
+Generation 208: Best = 499.0357, Mean = 480.5384
+Generation 209: Best = 499.0357, Mean = 466.9460
+Generation 210: Best = 499.0357, Mean = 477.5369
+Generation 211: Best = 499.3685, Mean = 484.5885
+Generation 212: Best = 499.3685, Mean = 484.5923
+Generation 213: Best = 499.3685, Mean = 482.2798
+Generation 214: Best = 500.2189, Mean = 465.1080
+Generation 215: Best = 500.7201, Mean = 458.2724
+Generation 216: Best = 500.7201, Mean = 448.8898
+Generation 217: Best = 500.7201, Mean = 478.2430
+Generation 218: Best = 500.7201, Mean = 484.2537
+Generation 219: Best = 500.7201, Mean = 467.5069
+Generation 220: Best = 501.2843, Mean = 450.8345
+Generation 221: Best = 501.3082, Mean = 477.5749
+Generation 222: Best = 501.3082, Mean = 466.6222
+Generation 223: Best = 505.8143, Mean = 480.5842
+Generation 224: Best = 505.8143, Mean = 483.0470
+Generation 225: Best = 505.8143, Mean = 470.3286
+Generation 226: Best = 505.8143, Mean = 478.7213
+Generation 227: Best = 510.3723, Mean = 481.8835
+Generation 228: Best = 510.3723, Mean = 486.8984
+Generation 229: Best = 510.3723, Mean = 487.1324
+Generation 230: Best = 510.3723, Mean = 485.9489
+Generation 231: Best = 510.3723, Mean = 485.7513
+Generation 232: Best = 510.3723, Mean = 481.0047
+Generation 233: Best = 513.7103, Mean = 478.7140
+Generation 234: Best = 513.7103, Mean = 491.5477
+Generation 235: Best = 513.7103, Mean = 491.5891
+Generation 236: Best = 513.7103, Mean = 479.7243
+Generation 237: Best = 513.7103, Mean = 484.2678
+Generation 238: Best = 513.7103, Mean = 489.6716
+Generation 239: Best = 513.7103, Mean = 479.3685
+Generation 240: Best = 513.7103, Mean = 478.5161
+Generation 241: Best = 514.4336, Mean = 485.4855
+Generation 242: Best = 518.1846, Mean = 469.9569
+Generation 243: Best = 518.1846, Mean = 481.0047
+Generation 244: Best = 518.1846, Mean = 484.6211
+Generation 245: Best = 518.1846, Mean = 490.6394
+Generation 246: Best = 518.1846, Mean = 492.8290
+Generation 247: Best = 518.1846, Mean = 482.7616
+Generation 248: Best = 518.1846, Mean = 482.1205
+Generation 249: Best = 518.1846, Mean = 490.9037
+
+Best Grocery List at Generation 250:
+Kellogg's Frosted Mini-Wheats Breakfast Cereal, Blueberry, Family Pack, Excellent Source of Fiber, 22oz 1
+Hunt's Tomato Paste, 100% Natural Tomatoes, 6 Oz 1
+VALLEY FRESH 100% Natural Premium White Chunk Chicken Breast, 5 oz 1
+Great Value Pinto Beans, 8 lb 11
+Great Value Premium Tomato Basil Chunk Light Tuna, 2.6 oz 1
+FAGE Total 5% Milkfat Strawberry Greek Yogurt - 5.3oz 1
+Great Value Whipped Topping, 8 oz 1
+Nestlé Toll House Unicorn Vanilla Chips, 10 oz. Bag – Pink and Blue Swirled Morsels Made with Real Vanilla for Cookies, Brownies, Pancakes and More 1
+Pixy Stix Candy Filled Fun Straws 3.2o Bag (Pack of 15) 1
+Great Value Penne Pasta, 16 oz 1
+Crunch 'n Munch Buttery Toffee Popcorn with Peanuts, 6 Oz 1
+Total Cost: 73.38
+Fitness: 518.1846
+
+Generation 250: Best = 518.1846, Mean = 499.9633
+Generation 251: Best = 519.2871, Mean = 489.4660
+Generation 252: Best = 519.2871, Mean = 497.2543
+Generation 253: Best = 519.2871, Mean = 487.0663
+Generation 254: Best = 519.7056, Mean = 502.3113
+Generation 255: Best = 523.8746, Mean = 509.6128
+Generation 256: Best = 523.8746, Mean = 492.6329
+Generation 257: Best = 523.8746, Mean = 482.3604
+Generation 258: Best = 523.8746, Mean = 491.2482
+Generation 259: Best = 523.8746, Mean = 506.4631
+Generation 260: Best = 523.8746, Mean = 503.4554
+Generation 261: Best = 523.8746, Mean = 507.3184
+Generation 262: Best = 523.8746, Mean = 493.4997
+Generation 263: Best = 523.8746, Mean = 495.2463
+Generation 264: Best = 523.8746, Mean = 495.6886
+Generation 265: Best = 523.8746, Mean = 507.1407
+Generation 266: Best = 523.8746, Mean = 499.6186
+Generation 267: Best = 523.8746, Mean = 496.7767
+Generation 268: Best = 524.4738, Mean = 484.2045
+Generation 269: Best = 524.4738, Mean = 488.2343
+Generation 270: Best = 524.4738, Mean = 501.0460
+Generation 271: Best = 531.8088, Mean = 503.7718
+Generation 272: Best = 531.8088, Mean = 497.2475
+Generation 273: Best = 531.8088, Mean = 497.6971
+Generation 274: Best = 531.8088, Mean = 490.7950
+Generation 275: Best = 531.8088, Mean = 496.4030
+Generation 276: Best = 531.8088, Mean = 486.7216
+Generation 277: Best = 531.8088, Mean = 488.4598
+Generation 278: Best = 531.8088, Mean = 464.0416
+Generation 279: Best = 531.8088, Mean = 491.6438
+Generation 280: Best = 531.8088, Mean = 495.4153
+Generation 281: Best = 531.8088, Mean = 504.3953
+Generation 282: Best = 531.8088, Mean = 494.8412
+Generation 283: Best = 531.8088, Mean = 505.0870
+Generation 284: Best = 531.8088, Mean = 520.7841
+Generation 285: Best = 531.8088, Mean = 494.5688
+Generation 286: Best = 531.8088, Mean = 510.6582
+Generation 287: Best = 531.8088, Mean = 514.4800
+Generation 288: Best = 531.8088, Mean = 490.0111
+Generation 289: Best = 531.8088, Mean = 502.3041
+Generation 290: Best = 531.8088, Mean = 497.0990
+Generation 291: Best = 531.8088, Mean = 490.1021
+Generation 292: Best = 531.8088, Mean = 505.0057
+Generation 293: Best = 531.8088, Mean = 515.4420
+Generation 294: Best = 531.8088, Mean = 502.9874
+Generation 295: Best = 531.8088, Mean = 510.1133
+Generation 296: Best = 531.8088, Mean = 512.6723
+Generation 297: Best = 531.8088, Mean = 496.2123
+Generation 298: Best = 531.8088, Mean = 501.1418
+Generation 299: Best = 531.8088, Mean = 516.9131
+Generation 300: Best = 531.8088, Mean = 493.1487
+Generation 301: Best = 531.8088, Mean = 513.0986
+Generation 302: Best = 531.8088, Mean = 509.3513
+Generation 303: Best = 531.8088, Mean = 500.2746
+Generation 304: Best = 531.8088, Mean = 498.5058
+Generation 305: Best = 531.8088, Mean = 510.5125
+Generation 306: Best = 531.8088, Mean = 503.8768
+Generation 307: Best = 531.8088, Mean = 515.5857
+Generation 308: Best = 531.8088, Mean = 506.5071
+Generation 309: Best = 531.8088, Mean = 502.6661
+Generation 310: Best = 531.8088, Mean = 491.0925
+Generation 311: Best = 531.8088, Mean = 500.2687
+Generation 312: Best = 533.2398, Mean = 498.3601
+Generation 313: Best = 533.2398, Mean = 498.7720
+Generation 314: Best = 537.7116, Mean = 503.6355
+Generation 315: Best = 537.7116, Mean = 501.4336
+Generation 316: Best = 540.6445, Mean = 497.5035
+Generation 317: Best = 540.6445, Mean = 506.7297
+Generation 318: Best = 540.6445, Mean = 503.1910
+Generation 319: Best = 544.0318, Mean = 493.0285
+Generation 320: Best = 544.0318, Mean = 506.9958
+Generation 321: Best = 544.0318, Mean = 515.7285
+Generation 322: Best = 544.0318, Mean = 509.1390
+Generation 323: Best = 544.0318, Mean = 504.9582
+Generation 324: Best = 544.0318, Mean = 493.1721
+Generation 325: Best = 544.0318, Mean = 498.2555
+Generation 326: Best = 544.0318, Mean = 514.9657
+Generation 327: Best = 544.0318, Mean = 511.7030
+Generation 328: Best = 544.0318, Mean = 516.9508
+Generation 329: Best = 544.0318, Mean = 522.7753
+Generation 330: Best = 544.0318, Mean = 496.8879
+Generation 331: Best = 544.0318, Mean = 520.3426
+Generation 332: Best = 544.0318, Mean = 525.4939
+Generation 333: Best = 546.9530, Mean = 506.5539
+Generation 334: Best = 546.9530, Mean = 514.5301
+Generation 335: Best = 546.9530, Mean = 496.1235
+Generation 336: Best = 546.9530, Mean = 491.9420
+Generation 337: Best = 546.9530, Mean = 504.9304
+Generation 338: Best = 546.9530, Mean = 500.4095
+Generation 339: Best = 546.9530, Mean = 516.6732
+Generation 340: Best = 546.9530, Mean = 510.5913
+Generation 341: Best = 546.9530, Mean = 517.1362
+Generation 342: Best = 546.9530, Mean = 506.7172
+Generation 343: Best = 546.9530, Mean = 502.7199
+Generation 344: Best = 546.9530, Mean = 524.6894
+Generation 345: Best = 546.9530, Mean = 517.4745
+Generation 346: Best = 546.9530, Mean = 500.8952
+Generation 347: Best = 546.9530, Mean = 513.5623
+Generation 348: Best = 546.9530, Mean = 506.0101
+Generation 349: Best = 550.1582, Mean = 513.0514
+Generation 350: Best = 550.1582, Mean = 521.4502
+Generation 351: Best = 550.1582, Mean = 521.4249
+Generation 352: Best = 550.1582, Mean = 514.4295
+Generation 353: Best = 550.1582, Mean = 522.4218
+Generation 354: Best = 550.1582, Mean = 516.1930
+Generation 355: Best = 550.1582, Mean = 504.4603
+Generation 356: Best = 550.1582, Mean = 520.4582
+Generation 357: Best = 550.1582, Mean = 508.8658
+Generation 358: Best = 550.1582, Mean = 519.2137
+Generation 359: Best = 550.1582, Mean = 512.4408
+Generation 360: Best = 550.1582, Mean = 518.1280
+Generation 361: Best = 550.1582, Mean = 516.6484
+Generation 362: Best = 551.3370, Mean = 513.4821
+Generation 363: Best = 551.3370, Mean = 524.0257
+Generation 364: Best = 551.3370, Mean = 517.5595
+Generation 365: Best = 553.5034, Mean = 530.9345
+Generation 366: Best = 553.5034, Mean = 515.2963
+Generation 367: Best = 553.5034, Mean = 524.7445
+Generation 368: Best = 553.5034, Mean = 522.4580
+Generation 369: Best = 553.5034, Mean = 517.6321
+Generation 370: Best = 553.5034, Mean = 510.0117
+Generation 371: Best = 553.5034, Mean = 535.2259
+Generation 372: Best = 553.5034, Mean = 504.5520
+Generation 373: Best = 553.5034, Mean = 524.8085
+Generation 374: Best = 553.5034, Mean = 519.5413
+Generation 375: Best = 553.5034, Mean = 515.4213
+Generation 376: Best = 553.5034, Mean = 514.4381
+Generation 377: Best = 553.5034, Mean = 515.2944
+Generation 378: Best = 553.5034, Mean = 527.7023
+Generation 379: Best = 553.5034, Mean = 522.4522
+Generation 380: Best = 553.5034, Mean = 515.1546
+Generation 381: Best = 553.5034, Mean = 522.5203
+Generation 382: Best = 557.0763, Mean = 526.7975
+Generation 383: Best = 557.0763, Mean = 520.2046
+Generation 384: Best = 557.0763, Mean = 526.9366
+Generation 385: Best = 557.0763, Mean = 515.6240
+Generation 386: Best = 557.0763, Mean = 531.0594
+Generation 387: Best = 557.0763, Mean = 510.2780
+Generation 388: Best = 557.0763, Mean = 515.6263
+Generation 389: Best = 557.0763, Mean = 528.2652
+Generation 390: Best = 557.0763, Mean = 504.6764
+Generation 391: Best = 557.0763, Mean = 521.3706
+Generation 392: Best = 557.0763, Mean = 537.9185
+Generation 393: Best = 557.0763, Mean = 529.4996
+Generation 394: Best = 559.4915, Mean = 525.6829
+Generation 395: Best = 559.4915, Mean = 488.4469
+Generation 396: Best = 559.4915, Mean = 517.0715
+Generation 397: Best = 559.4915, Mean = 511.4831
+Generation 398: Best = 559.4915, Mean = 516.2427
+Generation 399: Best = 559.4915, Mean = 525.0020
+Generation 400: Best = 559.4915, Mean = 533.3181
+Generation 401: Best = 559.4915, Mean = 527.2472
+Generation 402: Best = 559.4915, Mean = 538.4859
+Generation 403: Best = 559.4915, Mean = 511.4923
+Generation 404: Best = 559.4915, Mean = 522.2688
+Generation 405: Best = 559.4915, Mean = 523.6792
+Generation 406: Best = 559.4915, Mean = 520.2903
+Generation 407: Best = 564.6908, Mean = 536.0551
+Generation 408: Best = 564.6908, Mean = 533.2203
+Generation 409: Best = 564.6908, Mean = 528.5133
+Generation 410: Best = 564.6908, Mean = 530.2847
+Generation 411: Best = 564.6908, Mean = 518.1526
+Generation 412: Best = 564.6908, Mean = 535.5120
+Generation 413: Best = 564.6908, Mean = 521.5185
+Generation 414: Best = 564.6908, Mean = 523.2140
+Generation 415: Best = 564.6908, Mean = 519.8054
+Generation 416: Best = 564.6908, Mean = 541.4750
+Generation 417: Best = 564.6908, Mean = 526.9080
+Generation 418: Best = 564.6908, Mean = 527.7013
+Generation 419: Best = 564.6908, Mean = 544.6947
+Generation 420: Best = 564.6908, Mean = 529.8786
+Generation 421: Best = 564.6908, Mean = 519.8713
+Generation 422: Best = 564.6908, Mean = 526.0949
+Generation 423: Best = 564.6908, Mean = 528.8171
+Generation 424: Best = 564.6908, Mean = 545.2861
+Generation 425: Best = 564.6908, Mean = 532.3549
+Generation 426: Best = 564.6908, Mean = 542.9862
+Generation 427: Best = 564.6908, Mean = 542.2813
+Generation 428: Best = 564.6908, Mean = 540.3628
+Generation 429: Best = 564.6908, Mean = 548.1698
+Generation 430: Best = 564.6908, Mean = 541.0379
+Generation 431: Best = 564.6908, Mean = 530.8300
+Generation 432: Best = 564.6908, Mean = 526.8511
+Generation 433: Best = 564.6908, Mean = 513.2410
+Generation 434: Best = 564.6908, Mean = 524.1779
+Generation 435: Best = 564.6908, Mean = 533.3727
+Generation 436: Best = 564.6908, Mean = 527.0367
+Generation 437: Best = 564.6908, Mean = 537.5915
+Generation 438: Best = 564.6908, Mean = 528.1712
+Generation 439: Best = 564.6908, Mean = 516.1677
+Generation 440: Best = 564.6908, Mean = 526.6307
+Generation 441: Best = 564.6908, Mean = 530.3653
+Generation 442: Best = 564.6908, Mean = 531.3168
+Generation 443: Best = 564.6908, Mean = 529.2612
+Generation 444: Best = 564.6908, Mean = 529.6012
+Generation 445: Best = 564.6908, Mean = 527.1338
+Generation 446: Best = 564.6908, Mean = 531.1914
+Generation 447: Best = 564.6908, Mean = 540.1746
+Generation 448: Best = 564.6908, Mean = 525.4627
+Generation 449: Best = 564.6908, Mean = 524.1836
+Generation 450: Best = 564.6908, Mean = 522.9081
+Generation 451: Best = 564.6908, Mean = 527.1724
+Generation 452: Best = 564.6908, Mean = 521.3779
+Generation 453: Best = 564.6908, Mean = 516.7140
+Generation 454: Best = 564.6908, Mean = 525.0003
+Generation 455: Best = 564.6908, Mean = 529.5977
+Generation 456: Best = 564.6908, Mean = 529.1814
+Generation 457: Best = 564.6908, Mean = 524.0810
+Generation 458: Best = 564.6908, Mean = 531.3675
+Generation 459: Best = 564.6908, Mean = 533.5559
+Generation 460: Best = 564.6908, Mean = 531.0995
+Generation 461: Best = 564.6908, Mean = 530.7773
+Generation 462: Best = 564.6908, Mean = 530.0526
+Generation 463: Best = 564.6908, Mean = 532.5563
+Generation 464: Best = 564.6908, Mean = 529.3512
+Generation 465: Best = 564.6908, Mean = 526.6618
+Generation 466: Best = 564.6908, Mean = 524.7974
+Generation 467: Best = 564.6908, Mean = 525.3025
+Generation 468: Best = 564.6908, Mean = 522.0545
+Generation 469: Best = 564.6908, Mean = 533.6510
+Generation 470: Best = 564.6908, Mean = 530.4745
+Generation 471: Best = 564.6908, Mean = 521.7272
+Generation 472: Best = 564.6908, Mean = 517.4051
+Generation 473: Best = 564.6908, Mean = 513.3087
+Generation 474: Best = 564.6908, Mean = 518.6394
+Generation 475: Best = 564.6908, Mean = 532.6130
+Generation 476: Best = 564.6908, Mean = 524.3856
+Generation 477: Best = 564.6908, Mean = 543.5503
+Generation 478: Best = 564.6908, Mean = 540.7961
+Generation 479: Best = 564.6908, Mean = 539.3645
+Generation 480: Best = 564.6908, Mean = 528.4069
+Generation 481: Best = 564.6908, Mean = 529.2113
+Generation 482: Best = 564.6908, Mean = 537.2077
+Generation 483: Best = 564.6908, Mean = 528.1326
+Generation 484: Best = 564.6908, Mean = 540.9933
+Generation 485: Best = 564.6908, Mean = 522.1121
+Generation 486: Best = 564.6908, Mean = 544.1588
+Generation 487: Best = 564.6908, Mean = 526.2742
+Generation 488: Best = 564.6908, Mean = 519.0862
+Generation 489: Best = 564.6908, Mean = 534.1435
+Generation 490: Best = 564.6908, Mean = 533.8561
+Generation 491: Best = 564.6908, Mean = 532.2929
+Generation 492: Best = 564.6908, Mean = 535.7395
+Generation 493: Best = 564.6908, Mean = 508.6901
+Generation 494: Best = 564.6908, Mean = 534.3035
+Generation 495: Best = 564.6908, Mean = 514.5817
+Generation 496: Best = 564.6908, Mean = 534.1925
+Generation 497: Best = 564.6908, Mean = 527.9238
+Generation 498: Best = 564.6908, Mean = 535.9928
+Generation 499: Best = 564.6908, Mean = 529.7564
+
+Best Grocery List at Generation 500:
+Kellogg's Frosted Mini-Wheats Breakfast Cereal, Blueberry, Family Pack, Excellent Source of Fiber, 22oz 1
+Hunt's Tomato Paste, 100% Natural Tomatoes, 6 Oz 1
+VALLEY FRESH 100% Natural Premium White Chunk Chicken Breast, 5 oz 1
+Great Value Pinto Beans, 8 lb 10
+Great Value Premium Tomato Basil Chunk Light Tuna, 2.6 oz 1
+FAGE Total 5% Milkfat Strawberry Greek Yogurt - 5.3oz 1
+Great Value Whipped Topping, 8 oz 1
+Nestlé Toll House Unicorn Vanilla Chips, 10 oz. Bag – Pink and Blue Swirled Morsels Made with Real Vanilla for Cookies, Brownies, Pancakes and More 1
+Pixy Stix Candy Filled Fun Straws 3.2o Bag (Pack of 15) 1
+Great Value Penne Pasta, 16 oz 1
+Crunch 'n Munch Buttery Toffee Popcorn with Peanuts, 6 Oz 1
+Justin's Square Pack Classic Peanut Butter - 1.15oz 1
+Munchies Peanut Butter Sandwich Crackers, 1.42 oz Bag 1
+Iberia Coconut Water - 10.5oz 1
+Sensible Portions Sea Salt Garden Veggie Straws - 1oz 1
+Great Value Mild Diced Tomatoes with Green Chilies, 10 Oz 1
+Duncan Hines Signature Perfectly Moist German Chocolate Cake Mix, 15.25 Oz 1
+Birds Eye Steamfresh Sauced Penne with Spinach & Parmesan Sauce, 10.8 Oz 1
+Great Value 100% Pure Pumpkin, 15 oz 1
+Campbell's Condensed Cream of Mushroom Soup, 10.5 Ounce Can 1
+Total Cost: 74.91
+Fitness: 564.6908
+
+Generation 500: Best = 564.6908, Mean = 535.1602
+Generation 501: Best = 565.6281, Mean = 538.3692
+Generation 502: Best = 567.0752, Mean = 523.8410
+Generation 503: Best = 567.0752, Mean = 535.7802
+Generation 504: Best = 567.0752, Mean = -inf
+Generation 505: Best = 567.0752, Mean = 532.8506
+Generation 506: Best = 567.0752, Mean = 529.2730
+Generation 507: Best = 567.0752, Mean = 535.9490
+Generation 508: Best = 567.0752, Mean = 536.2141
+Generation 509: Best = 567.0752, Mean = 539.7569
+Generation 510: Best = 567.0752, Mean = 503.8172
+Generation 511: Best = 567.0752, Mean = 518.1657
+Generation 512: Best = 567.0752, Mean = 524.8001
+Generation 513: Best = 567.0752, Mean = 510.7178
+Generation 514: Best = 567.0752, Mean = 531.9129
+Generation 515: Best = 567.0752, Mean = 528.9151
+Generation 516: Best = 567.0752, Mean = 524.9351
+Generation 517: Best = 567.0752, Mean = 547.0692
+Generation 518: Best = 567.0752, Mean = 533.6975
+Generation 519: Best = 567.0752, Mean = 523.2607
+Generation 520: Best = 567.0752, Mean = 520.2030
+Generation 521: Best = 567.0752, Mean = 523.1493
+Generation 522: Best = 567.0752, Mean = 523.5088
+Generation 523: Best = 567.0752, Mean = 538.2583
+Generation 524: Best = 567.0752, Mean = 538.6126
+Generation 525: Best = 567.0752, Mean = 531.4324
+Generation 526: Best = 567.0752, Mean = 530.9084
+Generation 527: Best = 567.0752, Mean = 515.0978
+Generation 528: Best = 567.0752, Mean = 539.4216
+Generation 529: Best = 567.0752, Mean = 530.5869
+Generation 530: Best = 567.0752, Mean = 549.1187
+Generation 531: Best = 567.0752, Mean = 540.9954
+Generation 532: Best = 567.0752, Mean = 534.8879
+Generation 533: Best = 567.0752, Mean = 547.3024
+Generation 534: Best = 567.0752, Mean = 540.8630
+Generation 535: Best = 567.0752, Mean = 515.1909
+Generation 536: Best = 567.0752, Mean = 519.7076
+Generation 537: Best = 567.0752, Mean = 532.5281
+Generation 538: Best = 567.0752, Mean = 540.8604
+Generation 539: Best = 567.0752, Mean = 530.5251
+Generation 540: Best = 567.0752, Mean = 518.4548
+Generation 541: Best = 567.0752, Mean = 538.0733
+Generation 542: Best = 567.0752, Mean = 528.9022
+Generation 543: Best = 567.0752, Mean = 525.9420
+Generation 544: Best = 567.0752, Mean = 521.8337
+Generation 545: Best = 567.0752, Mean = 526.7401
+Generation 546: Best = 567.0752, Mean = 538.0559
+Generation 547: Best = 567.0752, Mean = 532.5673
+Generation 548: Best = 567.0752, Mean = 530.9771
+Generation 549: Best = 567.0752, Mean = 509.8581
+Generation 550: Best = 567.0752, Mean = 521.6061
+Generation 551: Best = 567.0752, Mean = 534.7496
+Generation 552: Best = 567.0752, Mean = 536.3008
+Generation 553: Best = 567.0752, Mean = 540.0582
+Generation 554: Best = 567.0752, Mean = 538.2403
+Generation 555: Best = 567.0752, Mean = 537.8691
+Generation 556: Best = 567.0752, Mean = 537.8168
+Generation 557: Best = 567.0752, Mean = -inf
+Generation 558: Best = 567.0752, Mean = 527.7686
+Generation 559: Best = 567.0752, Mean = 543.6596
+Generation 560: Best = 567.0752, Mean = 538.7110
+Generation 561: Best = 567.0752, Mean = 530.1104
+Generation 562: Best = 567.0752, Mean = 531.2222
+Generation 563: Best = 567.0752, Mean = 519.5496
+Generation 564: Best = 567.0752, Mean = 493.4620
+Generation 565: Best = 567.0752, Mean = 523.0368
+Generation 566: Best = 567.0752, Mean = 531.1073
+Generation 567: Best = 567.0752, Mean = 536.5753
+Generation 568: Best = 567.0752, Mean = 507.7126
+Generation 569: Best = 567.0752, Mean = 526.6246
+Generation 570: Best = 567.0752, Mean = 529.4852
+Generation 571: Best = 567.0752, Mean = 533.4082
+Generation 572: Best = 567.0752, Mean = 524.5152
+Generation 573: Best = 567.0752, Mean = -inf
+Generation 574: Best = 567.0752, Mean = 517.1878
+Generation 575: Best = 567.0752, Mean = 531.9621
+Generation 576: Best = 567.0752, Mean = 526.1134
+Generation 577: Best = 567.0752, Mean = 521.4566
+Generation 578: Best = 567.0752, Mean = 533.7116
+Generation 579: Best = 567.0752, Mean = 535.5837
+Generation 580: Best = 567.0752, Mean = 534.2568
+Generation 581: Best = 567.0752, Mean = 524.3693
+Generation 582: Best = 567.0752, Mean = 538.6340
+Generation 583: Best = 567.0752, Mean = 525.2913
+Generation 584: Best = 567.0752, Mean = 525.4595
+Generation 585: Best = 567.0752, Mean = 525.5329
+Generation 586: Best = 567.0752, Mean = 518.1492
+Generation 587: Best = 567.0752, Mean = 512.5118
+Generation 588: Best = 567.0752, Mean = 524.5259
+Generation 589: Best = 567.0752, Mean = 525.0036
+Generation 590: Best = 567.0752, Mean = 524.1408
+Generation 591: Best = 567.0752, Mean = 545.8974
+Generation 592: Best = 567.0752, Mean = 542.6612
+Generation 593: Best = 567.0752, Mean = 539.8806
+Generation 594: Best = 567.0752, Mean = 523.9882
+Generation 595: Best = 575.6205, Mean = 526.8135
+Generation 596: Best = 575.6205, Mean = 523.4683
+Generation 597: Best = 575.6205, Mean = 526.7142
+Generation 598: Best = 575.6205, Mean = 528.9244
+Generation 599: Best = 575.6205, Mean = 534.2757
+Generation 600: Best = 575.6205, Mean = 534.3021
+Generation 601: Best = 575.6205, Mean = 546.8373
+Generation 602: Best = 575.6205, Mean = 544.5894
+Generation 603: Best = 575.6205, Mean = 530.7785
+Generation 604: Best = 575.6205, Mean = 530.9694
+Generation 605: Best = 575.6205, Mean = 532.7142
+Generation 606: Best = 575.6205, Mean = -inf
+Generation 607: Best = 575.6205, Mean = 550.1709
+Generation 608: Best = 575.6205, Mean = 559.8237
+Generation 609: Best = 575.6205, Mean = 557.9662
+Generation 610: Best = 575.6205, Mean = 552.3462
+Generation 611: Best = 575.6205, Mean = 546.2066
+Generation 612: Best = 575.6205, Mean = 550.1760
+Generation 613: Best = 575.6205, Mean = 532.2649
+Generation 614: Best = 575.6205, Mean = 561.5178
+Generation 615: Best = 575.6205, Mean = 543.6647
+Generation 616: Best = 575.6205, Mean = 549.5703
+Generation 617: Best = 575.6205, Mean = 536.6222
+Generation 618: Best = 575.6205, Mean = 545.6411
+Generation 619: Best = 575.6205, Mean = 550.0982
+Generation 620: Best = 575.6205, Mean = 538.7619
+Generation 621: Best = 575.6205, Mean = 535.5372
+Generation 622: Best = 575.6205, Mean = 520.6336
+Generation 623: Best = 575.6205, Mean = 536.5954
+Generation 624: Best = 575.6205, Mean = 538.4647
+Generation 625: Best = 575.6205, Mean = 553.6265
+Generation 626: Best = 575.6205, Mean = 538.5589
+Generation 627: Best = 575.6205, Mean = 530.5861
+Generation 628: Best = 575.6205, Mean = 556.1952
+Generation 629: Best = 575.6205, Mean = 532.3267
+Generation 630: Best = 575.6205, Mean = 534.6324
+Generation 631: Best = 575.6205, Mean = 547.5730
+Generation 632: Best = 575.6205, Mean = 546.5390
+Generation 633: Best = 575.6205, Mean = 549.8964
+Generation 634: Best = 575.6205, Mean = 543.4567
+Generation 635: Best = 575.6205, Mean = 543.5504
+Generation 636: Best = 575.6205, Mean = 540.6043
+Generation 637: Best = 575.6205, Mean = 517.3737
+Generation 638: Best = 575.6205, Mean = 532.3496
+Generation 639: Best = 575.6205, Mean = 540.3512
+Generation 640: Best = 575.6205, Mean = 545.7077
+Generation 641: Best = 575.6205, Mean = 526.4620
+Generation 642: Best = 575.6205, Mean = 537.0299
+Generation 643: Best = 575.6205, Mean = 537.5214
+Generation 644: Best = 575.6205, Mean = 534.5369
+Generation 645: Best = 575.6205, Mean = 554.9316
+Generation 646: Best = 575.6205, Mean = 536.5866
+Generation 647: Best = 575.6205, Mean = 545.7859
+Generation 648: Best = 575.6205, Mean = 555.4941
+Generation 649: Best = 575.6205, Mean = 544.1054
+Generation 650: Best = 575.6205, Mean = 550.5203
+Generation 651: Best = 575.6205, Mean = 536.7008
+Generation 652: Best = 575.6205, Mean = 534.2504
+Generation 653: Best = 575.6205, Mean = 543.4357
+Generation 654: Best = 575.6205, Mean = 530.9529
+Generation 655: Best = 575.6205, Mean = 548.0264
+Generation 656: Best = 575.6205, Mean = 546.3136
+Generation 657: Best = 575.6205, Mean = 551.4069
+Generation 658: Best = 575.6205, Mean = 544.5324
+Generation 659: Best = 575.6205, Mean = 536.0668
+Generation 660: Best = 575.6205, Mean = 531.3613
+Generation 661: Best = 575.6205, Mean = 522.0912
+Generation 662: Best = 576.0405, Mean = 522.4607
+Generation 663: Best = 576.0405, Mean = 534.6450
+Generation 664: Best = 576.0405, Mean = 540.0595
+Generation 665: Best = 576.0405, Mean = -inf
+Generation 666: Best = 576.0405, Mean = 540.7850
+Generation 667: Best = 576.0405, Mean = 532.1431
+Generation 668: Best = 576.0405, Mean = 544.0174
+Generation 669: Best = 576.0405, Mean = 539.3753
+Generation 670: Best = 576.0405, Mean = 543.9659
+Generation 671: Best = 576.0405, Mean = 547.5541
+Generation 672: Best = 576.0405, Mean = 556.1461
+Generation 673: Best = 576.0405, Mean = 550.8285
+Generation 674: Best = 576.0405, Mean = 547.4068
+Generation 675: Best = 576.0405, Mean = 544.8458
+Generation 676: Best = 576.0405, Mean = 544.7660
+Generation 677: Best = 576.0405, Mean = 536.8977
+Generation 678: Best = 576.0405, Mean = 543.9873
+Generation 679: Best = 576.0405, Mean = 539.4233
+Generation 680: Best = 576.0405, Mean = 525.8709
+Generation 681: Best = 576.0405, Mean = 546.7366
+Generation 682: Best = 576.0405, Mean = 542.6447
+Generation 683: Best = 576.0405, Mean = 549.1614
+Generation 684: Best = 576.0405, Mean = 547.8907
+Generation 685: Best = 576.0405, Mean = 547.8907
+Generation 686: Best = 576.0405, Mean = 528.2680
+Generation 687: Best = 576.0405, Mean = 548.9621
+Generation 688: Best = 576.0405, Mean = 541.8668
+Generation 689: Best = 576.0405, Mean = 557.7984
+Generation 690: Best = 576.0405, Mean = 530.5488
+Generation 691: Best = 576.0405, Mean = 550.8091
+Generation 692: Best = 576.0405, Mean = 541.2538
+Generation 693: Best = 576.0405, Mean = 530.4964
+Generation 694: Best = 576.0405, Mean = 528.2348
+Generation 695: Best = 576.0405, Mean = 552.7292
+Generation 696: Best = 576.0405, Mean = 542.9718
+Generation 697: Best = 579.1792, Mean = 543.6602
+Generation 698: Best = 579.1792, Mean = 543.4926
+Generation 699: Best = 579.1792, Mean = 550.2441
+Generation 700: Best = 579.1792, Mean = 546.2327
+Generation 701: Best = 579.1792, Mean = 538.8411
+Generation 702: Best = 579.1792, Mean = 542.1449
+Generation 703: Best = 579.1792, Mean = 539.9207
+Generation 704: Best = 579.1792, Mean = 530.0141
+Generation 705: Best = 579.1792, Mean = 546.2265
+Generation 706: Best = 579.1792, Mean = 541.4798
+Generation 707: Best = 579.1792, Mean = 550.7221
+Generation 708: Best = 579.1792, Mean = 549.5094
+Generation 709: Best = 579.1792, Mean = 559.2545
+Generation 710: Best = 579.1792, Mean = 545.3671
+Generation 711: Best = 579.1792, Mean = 522.4712
+Generation 712: Best = 579.1792, Mean = 553.2634
+Generation 713: Best = 579.1792, Mean = 541.8028
+Generation 714: Best = 579.1792, Mean = 543.2988
+Generation 715: Best = 579.1792, Mean = 540.5812
+Generation 716: Best = 579.1792, Mean = 541.4772
+Generation 717: Best = 579.1792, Mean = 516.6957
+Generation 718: Best = 579.1792, Mean = 523.4505
+Generation 719: Best = 579.1792, Mean = 539.5107
+Generation 720: Best = 579.1792, Mean = 548.5150
+Generation 721: Best = 579.1792, Mean = 546.4814
+Generation 722: Best = 579.1792, Mean = 552.3748
+Generation 723: Best = 579.1792, Mean = 552.3210
+Generation 724: Best = 579.1792, Mean = 547.3088
+Generation 725: Best = 579.1792, Mean = 549.7341
+Generation 726: Best = 579.1792, Mean = 545.0348
+Generation 727: Best = 579.1792, Mean = 557.2310
+Generation 728: Best = 579.1792, Mean = 548.3570
+Generation 729: Best = 579.1792, Mean = 536.1652
+Generation 730: Best = 579.1792, Mean = 531.8967
+Generation 731: Best = 579.1792, Mean = 537.2230
+Generation 732: Best = 579.1792, Mean = 538.9190
+Generation 733: Best = 579.1792, Mean = 540.2902
+Generation 734: Best = 579.1792, Mean = 544.8908
+Generation 735: Best = 579.1792, Mean = 534.6545
+Generation 736: Best = 579.1792, Mean = 548.2767
+Generation 737: Best = 579.1792, Mean = 530.7848
+Generation 738: Best = 579.1792, Mean = 549.5798
+Generation 739: Best = 579.1792, Mean = 537.2835
+Generation 740: Best = 579.1792, Mean = 550.3174
+Generation 741: Best = 579.1792, Mean = 561.1258
+Generation 742: Best = 579.1792, Mean = 550.3775
+Generation 743: Best = 579.1792, Mean = 543.7113
+Generation 744: Best = 579.1792, Mean = 538.5688
+Generation 745: Best = 579.1792, Mean = 545.5050
+Generation 746: Best = 579.1792, Mean = 537.4961
+Generation 747: Best = 579.1792, Mean = 544.5253
+Generation 748: Best = 579.1792, Mean = 553.5787
+Generation 749: Best = 579.1792, Mean = 536.6244
+Generation 750: Best = 579.1792, Mean = 536.3431
+Generation 751: Best = 579.1792, Mean = 535.2422
+Generation 752: Best = 579.1792, Mean = 559.6166
+Generation 753: Best = 579.1792, Mean = 544.9225
+Generation 754: Best = 579.1792, Mean = 539.7130
+Generation 755: Best = 579.1792, Mean = 556.8547
+Generation 756: Best = 579.1792, Mean = 539.2689
+Generation 757: Best = 579.1792, Mean = 540.2419
+Generation 758: Best = 579.1792, Mean = 551.4354
+Generation 759: Best = 579.1792, Mean = 541.0364
+Generation 760: Best = 579.1792, Mean = 544.3525
+Generation 761: Best = 579.1792, Mean = 545.0579
+Generation 762: Best = 579.1792, Mean = 533.3910
+Generation 763: Best = 579.1792, Mean = 541.8352
+Generation 764: Best = 579.1792, Mean = 527.1561
+Generation 765: Best = 579.1792, Mean = 535.8158
+Generation 766: Best = 579.1792, Mean = 532.9480
+Generation 767: Best = 579.1792, Mean = 557.3098
+Generation 768: Best = 579.1792, Mean = 536.7970
+Generation 769: Best = 579.1792, Mean = 538.8315
+Generation 770: Best = 579.1792, Mean = 551.2276
+Generation 771: Best = 579.1792, Mean = 549.7715
+Generation 772: Best = 579.1792, Mean = 541.7105
+Generation 773: Best = 579.1792, Mean = 534.6035
+Generation 774: Best = 579.1792, Mean = 539.3918
+Generation 775: Best = 579.1792, Mean = 528.4844
+Generation 776: Best = 579.1792, Mean = 542.1643
+Generation 777: Best = 579.1792, Mean = 553.4812
+Generation 778: Best = 579.1792, Mean = 543.0261
+Generation 779: Best = 579.1792, Mean = 546.3568
+Generation 780: Best = 579.1792, Mean = 551.5852
+Generation 781: Best = 579.1792, Mean = 551.3173
+Generation 782: Best = 579.1792, Mean = 548.6715
+Generation 783: Best = 579.1792, Mean = 558.0043
+Generation 784: Best = 579.1792, Mean = 543.4844
+Generation 785: Best = 579.1792, Mean = 538.2509
+Generation 786: Best = 579.1792, Mean = 553.1444
+Generation 787: Best = 579.1792, Mean = 547.5209
+Generation 788: Best = 579.1792, Mean = 551.3653
+Generation 789: Best = 579.1792, Mean = 541.4973
+Generation 790: Best = 579.1792, Mean = 540.7403
+Generation 791: Best = 579.1792, Mean = 539.3083
+Generation 792: Best = 579.1792, Mean = 537.6127
+Generation 793: Best = 579.1792, Mean = 535.7058
+Generation 794: Best = 579.1792, Mean = 535.9789
+Generation 795: Best = 579.1792, Mean = 540.5818
+Generation 796: Best = 579.1792, Mean = 546.1059
+Generation 797: Best = 579.1792, Mean = 546.4112
+Generation 798: Best = 579.1792, Mean = 542.3573
+Generation 799: Best = 579.1792, Mean = 540.7651
+Generation 800: Best = 579.1792, Mean = 540.7728
+Generation 801: Best = 579.1792, Mean = 553.6112
+Generation 802: Best = 579.1792, Mean = 549.2933
+Generation 803: Best = 579.1792, Mean = 550.0588
+Generation 804: Best = 579.1792, Mean = 537.9001
+Generation 805: Best = 579.1792, Mean = 548.4515
+Generation 806: Best = 579.1792, Mean = 549.9752
+Generation 807: Best = 579.1792, Mean = 542.4506
+Generation 808: Best = 579.1792, Mean = 562.8217
+Generation 809: Best = 579.1792, Mean = 552.2332
+Generation 810: Best = 579.1792, Mean = 559.5549
+Generation 811: Best = 579.1792, Mean = 549.8681
+Generation 812: Best = 579.1792, Mean = 544.4519
+Generation 813: Best = 579.1792, Mean = 541.8828
+Generation 814: Best = 579.1792, Mean = 531.3327
+Generation 815: Best = 579.1792, Mean = 546.6331
+Generation 816: Best = 579.1792, Mean = 529.2855
+Generation 817: Best = 579.1792, Mean = 552.3411
+Generation 818: Best = 579.1792, Mean = 549.6647
+Generation 819: Best = 579.1792, Mean = 536.0634
+Generation 820: Best = 579.1792, Mean = 545.7810
+Generation 821: Best = 579.1792, Mean = 559.9914
+Generation 822: Best = 579.1792, Mean = 548.9259
+Generation 823: Best = 579.1792, Mean = 560.6184
+Generation 824: Best = 579.1792, Mean = 543.9582
+Generation 825: Best = 579.1792, Mean = 530.0929
+Generation 826: Best = 579.1792, Mean = 545.1619
+Generation 827: Best = 579.1792, Mean = 552.9729
+Generation 828: Best = 579.1792, Mean = 545.6328
+Generation 829: Best = 579.1792, Mean = 537.7884
+Generation 830: Best = 579.1792, Mean = 539.3451
+Generation 831: Best = 579.1792, Mean = 548.5396
+Generation 832: Best = 579.1792, Mean = 526.7363
+Generation 833: Best = 579.1792, Mean = 538.8527
+Generation 834: Best = 579.1792, Mean = 560.8762
+Generation 835: Best = 579.1792, Mean = 552.6979
+Generation 836: Best = 579.1792, Mean = 546.2611
+Generation 837: Best = 579.1792, Mean = 546.9084
+Generation 838: Best = 579.1792, Mean = 548.6192
+Generation 839: Best = 579.1792, Mean = 546.4091
+Generation 840: Best = 579.1792, Mean = 526.5893
+Generation 841: Best = 579.1792, Mean = 535.4569
+Generation 842: Best = 579.1792, Mean = 527.1046
+Generation 843: Best = 579.1792, Mean = 542.0173
+Generation 844: Best = 579.1792, Mean = 548.9066
+Generation 845: Best = 579.1792, Mean = 544.9511
+Generation 846: Best = 579.1792, Mean = 549.4564
+Generation 847: Best = 579.1792, Mean = 545.5494
+Generation 848: Best = 579.1792, Mean = 549.8022
+Generation 849: Best = 579.1792, Mean = 552.2948
+Generation 850: Best = 579.1792, Mean = 531.0979
+Generation 851: Best = 579.1792, Mean = 552.6370
+Generation 852: Best = 579.1792, Mean = 543.8095
+Generation 853: Best = 579.1792, Mean = 546.6302
+Generation 854: Best = 579.1792, Mean = 542.0989
+Generation 855: Best = 579.1792, Mean = 551.6737
+Generation 856: Best = 579.1792, Mean = 533.1067
+Generation 857: Best = 579.1792, Mean = 540.3659
+Generation 858: Best = 579.1792, Mean = 538.9643
+Generation 859: Best = 579.1792, Mean = 552.9004
+Generation 860: Best = 579.1792, Mean = 539.6592
+Generation 861: Best = 579.1792, Mean = 537.4344
+Generation 862: Best = 579.1792, Mean = 539.0708
+Generation 863: Best = 579.1792, Mean = 539.4441
+Generation 864: Best = 579.1792, Mean = 545.9615
+Generation 865: Best = 579.1792, Mean = 544.9827
+Generation 866: Best = 579.1792, Mean = 551.6927
+Generation 867: Best = 579.1792, Mean = 543.7720
+Generation 868: Best = 579.1792, Mean = 537.8570
+Generation 869: Best = 579.1792, Mean = 545.5897
+Generation 870: Best = 579.1792, Mean = 538.3274
+Generation 871: Best = 579.1792, Mean = 541.4188
+Generation 872: Best = 579.1792, Mean = 546.5413
+Generation 873: Best = 579.1792, Mean = 547.7191
+Generation 874: Best = 579.1792, Mean = 543.9568
+Generation 875: Best = 579.1792, Mean = 554.5455
+Generation 876: Best = 579.1792, Mean = 552.1832
+Generation 877: Best = 579.1792, Mean = 553.9482
+Generation 878: Best = 579.1792, Mean = 553.5247
+Generation 879: Best = 579.1792, Mean = 543.6946
+Generation 880: Best = 579.1792, Mean = 534.4274
+Generation 881: Best = 579.1792, Mean = 542.1553
+Generation 882: Best = 579.1792, Mean = 551.6734
+Generation 883: Best = 580.1537, Mean = 543.8423
+Generation 884: Best = 580.1537, Mean = 549.5719
+Generation 885: Best = 580.1537, Mean = 532.7032
+Generation 886: Best = 580.1537, Mean = 553.0913
+Generation 887: Best = 584.9377, Mean = 539.1003
+Generation 888: Best = 584.9377, Mean = 561.7861
+Generation 889: Best = 584.9377, Mean = 542.5636
+Generation 890: Best = 584.9377, Mean = 552.4750
+Generation 891: Best = 584.9377, Mean = 549.3467
+Generation 892: Best = 584.9377, Mean = 553.8913
+Generation 893: Best = 584.9377, Mean = 559.4493
+Generation 894: Best = 584.9377, Mean = 553.4303
+Generation 895: Best = 584.9377, Mean = 560.0494
+Generation 896: Best = 584.9377, Mean = 558.8515
+Generation 897: Best = 584.9918, Mean = 547.7624
+Generation 898: Best = 584.9918, Mean = 547.4718
+Generation 899: Best = 584.9918, Mean = 539.0906
+Generation 900: Best = 584.9918, Mean = 542.9477
+Generation 901: Best = 584.9918, Mean = 539.4645
+Generation 902: Best = 584.9918, Mean = 541.2803
+Generation 903: Best = 584.9918, Mean = 528.9891
+Generation 904: Best = 584.9918, Mean = 550.5795
+Generation 905: Best = 584.9918, Mean = 529.7662
+Generation 906: Best = 584.9918, Mean = 530.4537
+Generation 907: Best = 584.9918, Mean = 545.3439
+Generation 908: Best = 584.9918, Mean = 555.2932
+Generation 909: Best = 584.9918, Mean = 540.5627
+Generation 910: Best = 584.9918, Mean = 547.5261
+Generation 911: Best = 584.9918, Mean = 545.4354
+Generation 912: Best = 584.9918, Mean = 548.1534
+Generation 913: Best = 584.9918, Mean = 529.9338
+Generation 914: Best = 584.9918, Mean = 549.0805
+Generation 915: Best = 584.9918, Mean = 535.7418
+Generation 916: Best = 584.9918, Mean = 543.5008
+Generation 917: Best = 584.9918, Mean = 543.5683
+Generation 918: Best = 584.9918, Mean = 546.6172
+Generation 919: Best = 584.9918, Mean = 550.3503
+Generation 920: Best = 584.9918, Mean = 541.8188
+Generation 921: Best = 584.9918, Mean = 540.0482
+Generation 922: Best = 584.9918, Mean = 547.2649
+Generation 923: Best = 584.9918, Mean = 530.5688
+Generation 924: Best = 584.9918, Mean = 541.6607
+Generation 925: Best = 584.9918, Mean = 553.3078
+Generation 926: Best = 584.9918, Mean = 548.1973
+Generation 927: Best = 584.9918, Mean = 544.0541
+Generation 928: Best = 584.9918, Mean = 549.3273
+Generation 929: Best = 584.9918, Mean = 552.3370
+Generation 930: Best = 584.9918, Mean = 561.2753
+Generation 931: Best = 584.9918, Mean = 547.9982
+Generation 932: Best = 584.9918, Mean = 552.2781
+Generation 933: Best = 584.9918, Mean = 551.9386
+Generation 934: Best = 584.9918, Mean = 543.8964
+Generation 935: Best = 584.9918, Mean = 542.7500
+Generation 936: Best = 584.9918, Mean = 555.1977
+Generation 937: Best = 584.9918, Mean = 549.8628
+Generation 938: Best = 584.9918, Mean = 550.1744
+Generation 939: Best = 584.9918, Mean = 552.7016
+Generation 940: Best = 584.9918, Mean = 557.1951
+Generation 941: Best = 584.9918, Mean = 543.2723
+Generation 942: Best = 584.9918, Mean = 550.8553
+Generation 943: Best = 584.9918, Mean = 561.2087
+Generation 944: Best = 584.9918, Mean = 559.6321
+Generation 945: Best = 584.9918, Mean = 565.5994
+Generation 946: Best = 586.2438, Mean = 556.7969
+Generation 947: Best = 586.2438, Mean = 553.1210
+Generation 948: Best = 586.2438, Mean = 550.0778
+Generation 949: Best = 586.2438, Mean = 561.8309
+Generation 950: Best = 586.2438, Mean = 561.0044
+Generation 951: Best = 586.2438, Mean = 557.9797
+Generation 952: Best = 586.2438, Mean = 540.5658
+Generation 953: Best = 586.2438, Mean = 552.3571
+Generation 954: Best = 586.2438, Mean = 547.9644
+Generation 955: Best = 586.2438, Mean = 553.7712
+Generation 956: Best = 586.2438, Mean = 540.8700
+Generation 957: Best = 586.2438, Mean = 533.2292
+Generation 958: Best = 586.2438, Mean = 557.5454
+Generation 959: Best = 586.2438, Mean = 549.8253
+Generation 960: Best = 586.2438, Mean = 532.1246
+Generation 961: Best = 586.2438, Mean = 537.5621
+Generation 962: Best = 586.2438, Mean = 557.3466
+Generation 963: Best = 586.2438, Mean = 542.2142
+Generation 964: Best = 586.2438, Mean = 547.4942
+Generation 965: Best = 586.2438, Mean = 545.4669
+Generation 966: Best = 586.2438, Mean = 548.2421
+Generation 967: Best = 586.2438, Mean = 552.3765
+Generation 968: Best = 586.2438, Mean = 540.3186
+Generation 969: Best = 586.2438, Mean = 539.8321
+Generation 970: Best = 586.2438, Mean = 559.3740
+Generation 971: Best = 586.2438, Mean = 544.7982
+Generation 972: Best = 586.2438, Mean = 527.8237
+Generation 973: Best = 586.2438, Mean = 536.7222
+Generation 974: Best = 586.2438, Mean = 551.3499
+Generation 975: Best = 586.2438, Mean = 556.3724
+Generation 976: Best = 586.2438, Mean = 547.3949
+Generation 977: Best = 586.2438, Mean = 545.5765
+Generation 978: Best = 586.2438, Mean = 544.1630
+Generation 979: Best = 586.2438, Mean = 531.4577
+Generation 980: Best = 586.2438, Mean = 539.4795
+Generation 981: Best = 586.2438, Mean = 554.7500
+Generation 982: Best = 586.2438, Mean = 539.7150
+Generation 983: Best = 586.2438, Mean = 554.3886
+Generation 984: Best = 586.2438, Mean = 556.7662
+Generation 985: Best = 586.2438, Mean = 537.3921
+Generation 986: Best = 586.2438, Mean = 556.9710
+Generation 987: Best = 586.2438, Mean = 543.6626
+Generation 988: Best = 586.2438, Mean = 563.0077
+Generation 989: Best = 586.2438, Mean = 553.3560
+Generation 990: Best = 586.2438, Mean = 545.9953
+Generation 991: Best = 586.2438, Mean = 554.0553
+Generation 992: Best = 586.2438, Mean = 533.2979
+Generation 993: Best = 586.6325, Mean = 549.6172
+Generation 994: Best = 586.6325, Mean = 545.9595
+Generation 995: Best = 586.6325, Mean = 556.3486
+Generation 996: Best = 586.6325, Mean = 536.8817
+Generation 997: Best = 586.6325, Mean = 543.6538
+Generation 998: Best = 586.6325, Mean = 545.7602
+Generation 999: Best = 586.6325, Mean = 561.3674
+
+Best Grocery List at Generation 1000:
+Kellogg's Frosted Mini-Wheats Breakfast Cereal, Blueberry, Family Pack, Excellent Source of Fiber, 22oz 1
+Hunt's Tomato Paste, 100% Natural Tomatoes, 6 Oz 1
+VALLEY FRESH 100% Natural Premium White Chunk Chicken Breast, 5 oz 1
+Great Value Pinto Beans, 8 lb 10
+Great Value Premium Tomato Basil Chunk Light Tuna, 2.6 oz 1
+FAGE Total 5% Milkfat Strawberry Greek Yogurt - 5.3oz 1
+Great Value Whipped Topping, 8 oz 1
+Nestlé Toll House Unicorn Vanilla Chips, 10 oz. Bag – Pink and Blue Swirled Morsels Made with Real Vanilla for Cookies, Brownies, Pancakes and More 1
+Pixy Stix Candy Filled Fun Straws 3.2o Bag (Pack of 15) 1
+Great Value Penne Pasta, 16 oz 1
+Crunch 'n Munch Buttery Toffee Popcorn with Peanuts, 6 Oz 1
+Justin's Square Pack Classic Peanut Butter - 1.15oz 1
+Munchies Peanut Butter Sandwich Crackers, 1.42 oz Bag 1
+Iberia Coconut Water - 10.5oz 1
+Sensible Portions Sea Salt Garden Veggie Straws - 1oz 1
+Great Value 100% Pure Pumpkin, 15 oz 1
+Walmart Great Value Thick & Creamy Macaroni & Cheese, 7.25 oz 1
+JM Smucker Martha White  Cornbread & Muffin Mix, 7 oz 1
+Maruchan Instant Lunch Lime Flavor with Shrimp Soup - 2.25oz 1
+Goya Palmeritas, 5.82 oz 1
+Campbell's Canned Beans, Pork & Beans, 11 oz. Can 1
+Jolly Rancher Cherry Gelatin Dessert Mix, 3 oz Box 1
+Total Cost: 74.59
+Fitness: 586.6325
+
+Generation 1000: Best = 586.6325, Mean = 559.9476
+Actual GA Evaluations: 99100
+
+Best Grocery List:
+Kellogg's Frosted Mini-Wheats Breakfast Cereal, Blueberry, Family Pack, Excellent Source of Fiber, 22oz 1
+Hunt's Tomato Paste, 100% Natural Tomatoes, 6 Oz 1
+VALLEY FRESH 100% Natural Premium White Chunk Chicken Breast, 5 oz 1
+Great Value Pinto Beans, 8 lb 10
+Great Value Premium Tomato Basil Chunk Light Tuna, 2.6 oz 1
+FAGE Total 5% Milkfat Strawberry Greek Yogurt - 5.3oz 1
+Great Value Whipped Topping, 8 oz 1
+Nestlé Toll House Unicorn Vanilla Chips, 10 oz. Bag – Pink and Blue Swirled Morsels Made with Real Vanilla for Cookies, Brownies, Pancakes and More 1
+Pixy Stix Candy Filled Fun Straws 3.2o Bag (Pack of 15) 1
+Great Value Penne Pasta, 16 oz 1
+Crunch 'n Munch Buttery Toffee Popcorn with Peanuts, 6 Oz 1
+Justin's Square Pack Classic Peanut Butter - 1.15oz 1
+Munchies Peanut Butter Sandwich Crackers, 1.42 oz Bag 1
+Iberia Coconut Water - 10.5oz 1
+Sensible Portions Sea Salt Garden Veggie Straws - 1oz 1
+Great Value 100% Pure Pumpkin, 15 oz 1
+Walmart Great Value Thick & Creamy Macaroni & Cheese, 7.25 oz 1
+JM Smucker Martha White  Cornbread & Muffin Mix, 7 oz 1
+Maruchan Instant Lunch Lime Flavor with Shrimp Soup - 2.25oz 1
+Goya Palmeritas, 5.82 oz 1
+Campbell's Canned Beans, Pork & Beans, 11 oz. Can 1
+Jolly Rancher Cherry Gelatin Dessert Mix, 3 oz Box 1
+Total Cost: 74.59
+Final Fitness: 586.6324597175878
+Actual Random Search Evaluations: 99100
+Fitness Evaluation Budget: 99100
+
+Random Search Results:
+Sahale Snacks Honey Almonds Glazed Mix, Gluten-Free Snack, 4-Ounce Bag 2
+Pringles Extra BBQ Wavy Potato Crisps Chips - 4.8oz 4
+Great Value Pinto Beans, 8 lb 5
+Cinnamon Toast Crunch Flavored Cinnamon Bars  - 16ct 1
+STAR WARS Limited Edition Millennium Falcon Vanilla Ice Cream Sandwiches 6 ct Box 1
+Total Cost: 52.11
+Final Fitness: 310.33538027113866
